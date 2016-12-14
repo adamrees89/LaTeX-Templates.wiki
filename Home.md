@@ -6,4 +6,4 @@ The premise is simple, LaTeX is a powerful language, and can be used in many way
 
 Sections in the Wiki:
 
-* [[Report Template|Technical-Reports-Template]]
+* [[Technical Report Template|Technical-Reports-Template]]
